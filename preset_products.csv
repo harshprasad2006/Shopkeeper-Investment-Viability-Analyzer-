@@ -1,0 +1,107 @@
+
+name,cost,expected_sale_price,dealer_rating_10,market_demand_level
+Premium Coffee Maker,80.00,160.00,9,2 
+Smartphone Screen Protector,1.00,3.00,7,3 
+Specialty Art Brush Set,50.00,70.00,3,1 
+Standard HDMI Cable,5.00,8.00,10,3 
+Luxury Leather Wallet,40.00,60.00,6,1 
+Noise-Cancelling Headphones,150.00,299.00,8,3 
+Ergonomic Mesh Chair,220.00,450.00,7,2 
+Portable Solar Charger,35.00,65.00,9,2 
+Organic Cotton Towel Set,25.00,40.00,6,1 
+Vintage Mechanical Keyboard,90.00,150.00,10,2 
+Electric Stand Mixer,180.00,350.00,8,1 
+Smart Home Thermostat,75.00,120.00,9,3 
+Rechargeable Hand Warmer,12.00,25.00,5,3 
+High-Capacity Power Bank,45.00,80.00,7,2 
+Digital Drawing Tablet,110.00,200.00,8,2 
+Stainless Steel Water Bottle,8.00,22.00,10,3 
+Foldable Camping Tent,150.00,250.00,6,1 
+Advanced Drone Kit,350.00,699.00,9,1 
+Essential Oil Diffuser,20.00,45.00,5,2 
+Memory Foam Pillow,30.00,55.00,8,3 
+Professional Camera Tripod,60.00,110.00,7,2 
+Wireless Charging Pad,15.00,30.00,10,3 
+VR Headset Starter Kit,250.00,499.00,5,1 
+Gourmet Spice Collection,18.00,35.00,8,2 
+Adjustable Dumbbell Set,120.00,250.00,6,2 
+Electric Toothbrush,45.00,85.00,9,3 
+Home Security Camera,65.00,120.00,7,2 
+Bluetooth Speaker (Compact),28.00,50.00,6,3 
+Pet Grooming Vacuum,95.00,180.00,5,1 
+Mini Projector,130.00,250.00,8,2 
+Yoga Mat (Premium),22.00,40.00,10,3 
+Travel Luggage Set,190.00,350.00,7,1 
+Smartwatch Fitness Tracker,55.00,100.00,9,2 
+Indoor Herb Garden Kit,30.00,60.00,5,2
+Portable Espresso Maker,50.00,90.00,8,3 
+Aromatherapy Candle Set,15.00,30.00,6,1 
+4K Monitor (27-inch),300.00,550.00,9,2 
+Gaming Mouse (Wireless),40.00,75.00,10,3 
+High-Speed Blender,110.00,200.00,8,1 
+Air Fryer (Large),85.00,170.00,7,2 
+Desk Lamp with Wireless Charger,35.00,70.00,6,3 
+Subscription Box (Sample),10.00,25.00,5,1 
+E-Reader Tablet,95.00,180.00,8,2 
+Backpack for Laptops,30.00,55.00,9,3 
+Infrared Sauna Blanket,180.00,399.00,7,1 
+Weighted Blanket,45.00,90.00,6,2
+Non-Stick Cookware Set,70.00,150.00,10,3 
+Action Camera,120.00,250.00,8,2 
+Outdoor String Lights,15.00,35.00,5,3 
+Personalized Pet Tag,5.00,12.00,9,1 
+Automatic Cat Feeder,40.00,75.00,7,2 
+UV Sanitizer Box,25.00,50.00,6,3 
+Reusable Food Storage Bags,10.00,20.00,10,3 
+Telescopic Fishing Rod,45.00,80.00,5,1 
+Smart Bathroom Scale,35.00,65.00,8,2 
+Cold Brew Coffee Maker,20.00,40.00,7,3 
+Shoe Cleaning Kit,15.00,30.00,9,2 
+Bamboo Cutting Board Set,25.00,50.00,6,1 
+Portable Tire Inflator,55.00,100.00,10,2 
+Resistance Band Set,12.00,25.00,8,3 
+Car Dash Cam,65.00,130.00,7,2 
+Electric Kettle,30.00,60.00,5,3 
+Foot Massager Machine,80.00,170.00,9,1 
+Digital Photo Frame,75.00,150.00,6,2 
+Wine Aerator,18.00,35.00,10,3 
+LED Strip Lighting,10.00,25.00,8,2 
+Self-Cleaning Litter Box,200.00,450.00,7,1 
+Gaming Headset,50.00,95.00,9,2 
+Smart Plug Set (4-pack),20.00,40.00,5,3 
+Portable Hammock,35.00,70.00,6,2 
+Rechargeable Electric Lighter,8.00,18.00,10,3 
+Handheld Garment Steamer,40.00,80.00,8,1 
+Board Game (Strategy),25.00,45.00,7,2 
+Fitness Jump Rope,10.00,20.00,5,3 
+Acoustic Guitar Starter Kit,150.00,280.00,9,1 
+Robot Vacuum Cleaner,180.00,350.00,6,2 
+Silicone Baking Mat,5.00,15.00,10,3 
+Electric Wine Opener,15.00,30.00,8,2 
+Mini Waffle Maker,12.00,25.00,7,3 
+Indoor Putting Green,60.00,120.00,5,1 
+Wireless Security Alarm Kit,110.00,220.00,9,2 
+Headlamp (Rechargeable),20.00,40.00,6,3 
+Heated Travel Mug,30.00,60.00,10,2
+Collapsible Wagon,85.00,160.00,7,1 
+High-Quality Art Easel,70.00,130.00,5,2 
+Cast Iron Skillet,25.00,50.00,8,3 
+Digital Multimeter,30.00,55.00,9,2 
+Water Flosser,45.00,90.00,6,1 
+Car Vacuum Cleaner,35.00,70.00,10,2 
+Microfiber Cleaning Cloths,5.00,10.00,7,3 
+Instant Film Camera,80.00,150.00,5,1 
+Electric Snow Cone Maker,35.00,65.00,8,2 
+Portable Monitor (15-inch),140.00,270.00,9,3 
+Beard Trimmer Kit,25.00,50.00,6,2 
+Duct Tape (Heavy Duty),8.00,15.00,10,3 
+Home Weather Station,40.00,80.00,7,1 
+Survival First Aid Kit,15.00,35.00,5,2 
+Magnetic Phone Car Mount,10.00,20.00,8,3 
+Travel Hair Dryer,30.00,55.00,9,2 
+Under-Desk Elliptical,150.00,290.00,6,1 
+Smart Light Bulbs (4-pack),25.00,50.00,10,2 
+Rechargeable Book Light,10.00,20.00,7,3 
+Electric Heating Pad,15.00,30.00,5,1 
+Mesh Wi-Fi System,120.00,250.00,8,2 
+Gaming Chair (Ergonomic),200.00,400.00,9,1

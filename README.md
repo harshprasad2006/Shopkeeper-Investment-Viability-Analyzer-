@@ -1,2 +1,16 @@
-# Shopkeeper-Investment-Viability-Analyzer-
-The Shopkeeper Investment Viability Analyzer is a Python-based tool that helps shopkeepers make smart investment decisions by analyzing profit margin, market demand, and dealer rating using a weighted algorithm with real-time visual insights via Streamlit and Altair.
+# **Shopkeeper-Investment-Viability-Analyzer**
+
+## Authors ~
+###     Ameya Ingole (63)
+###     Krish Patel  (59)
+###     Harsh Prasad (33)
+
+first download these dependecies by using the following command :
+```bash
+    pip install streamlit pandas altair
+```
+
+To run the app using this command :
+```bash
+    streamlit run analyzer.py
+```
